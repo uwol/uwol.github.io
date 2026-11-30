@@ -353,3 +353,11 @@ p {
     top: 1px;
   }
 }
+
+.sidebar-wrapper .contact-container .contact-list .icon-x {
+  display: inline-block;
+  width: 1.28571429em;
+  height: 0.8em;
+  margin-right: 0.25em;
+  vertical-align: -0.05em;
+}
